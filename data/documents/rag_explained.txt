@@ -1,0 +1,19 @@
+Retrieval Augmented Generation (RAG)
+
+RAG is an AI framework that enhances large language model responses by retrieving relevant 
+information from external knowledge sources. Instead of relying solely on the model's 
+training data, RAG systems access up-to-date and domain-specific information.
+
+How RAG Works: First, documents are split into chunks and converted into vector embeddings. 
+These embeddings are stored in a vector database. When a user asks a question, the question 
+is also converted into an embedding. The system then finds the most similar document chunks 
+using vector similarity search. Finally, the retrieved chunks are passed to the LLM along 
+with the question to generate an informed response.
+
+Benefits of RAG include reduced hallucinations, access to current information, domain-specific 
+knowledge without fine-tuning, and transparent sourcing of information. RAG is particularly 
+useful for enterprise applications where accuracy and traceability are important.
+
+Vector Databases like ChromaDB, Pinecone, and FAISS are used to store and search embeddings 
+efficiently. They use algorithms like HNSW (Hierarchical Navigable Small World) for 
+approximate nearest neighbor search, enabling fast retrieval even with millions of vectors.

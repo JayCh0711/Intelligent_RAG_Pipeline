@@ -1,0 +1,30 @@
+# LLM & AI
+transformers>=4.36.0
+torch>=2.1.0
+accelerate>=0.25.0
+sentence-transformers>=2.2.2
+huggingface-hub>=0.20.0
+
+# Vector Database
+chromadb>=0.4.22
+
+# Document Processing
+PyPDF2>=3.0.1
+python-docx>=1.1.0
+langchain-text-splitters>=0.0.1
+
+# API
+fastapi>=0.108.0
+uvicorn>=0.25.0
+python-multipart>=0.0.6
+
+# Utilities
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Streamlit UI
+streamlit>=1.29.0
+streamlit-chat>=0.1.1
+watchdog>=3.0.0

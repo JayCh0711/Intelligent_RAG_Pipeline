@@ -1,0 +1,25 @@
+# Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is a branch of computer science dedicated to creating 
+intelligent machines that can perform tasks typically requiring human intelligence. 
+These tasks include visual perception, speech recognition, decision-making, and 
+language translation.
+
+## History of AI
+
+The field of AI was founded in 1956 at Dartmouth College. Early AI research focused 
+on symbolic reasoning and problem-solving. The AI winter periods in the 1970s and 
+1980s saw reduced funding due to unfulfilled expectations.
+
+## Modern AI
+
+Today's AI is powered by machine learning and deep learning. Neural networks with 
+millions of parameters can now recognize images, understand speech, and generate 
+human-like text. Large Language Models (LLMs) like GPT and LLaMA represent the 
+cutting edge of AI capabilities.
+
+## AI Applications
+
+AI is used in healthcare for diagnosis, in finance for fraud detection, in 
+transportation for autonomous vehicles, and in customer service for chatbots. 
+The technology continues to transform industries worldwide.

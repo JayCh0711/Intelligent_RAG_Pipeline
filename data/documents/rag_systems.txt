@@ -1,0 +1,42 @@
+# Retrieval-Augmented Generation (RAG)
+
+RAG is an AI architecture that enhances Large Language Model responses by 
+retrieving relevant information from external knowledge sources.
+
+## How RAG Works
+
+1. Document Ingestion: Documents are loaded, chunked, and converted to embeddings
+2. Vector Storage: Embeddings are stored in a vector database
+3. Query Processing: User questions are converted to embeddings
+4. Retrieval: Most similar document chunks are retrieved
+5. Generation: LLM generates response using retrieved context
+
+## Benefits of RAG
+
+- Reduced Hallucinations: Grounded in actual documents
+- Current Information: Access to up-to-date knowledge
+- Domain Expertise: Specialized knowledge without fine-tuning
+- Source Attribution: Can cite sources for transparency
+- Cost Effective: No need to retrain large models
+
+## RAG Components
+
+### Embedding Models
+Convert text to vector representations. Popular models include:
+- all-MiniLM-L6-v2 (fast and efficient)
+- text-embedding-ada-002 (OpenAI)
+- BGE and E5 models (open source)
+
+### Vector Databases
+Store and search embeddings efficiently:
+- ChromaDB (lightweight, local)
+- Pinecone (managed, scalable)
+- FAISS (Facebook's similarity search)
+- Weaviate (full-featured, open source)
+
+### LLMs for Generation
+Generate responses from context:
+- TinyLlama (small, efficient)
+- Mistral (excellent quality)
+- LLaMA 2 (Meta's open model)
+- Phi-2 (Microsoft's small model)

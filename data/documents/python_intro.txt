@@ -1,0 +1,7 @@
+
+        Python is a high-level programming language known for its simplicity.
+        It supports multiple programming paradigms including procedural, 
+        object-oriented, and functional programming. Python has a large 
+        standard library and an active community that develops third-party packages.
+        Popular frameworks include Django, Flask, FastAPI, and PyTorch.
+        

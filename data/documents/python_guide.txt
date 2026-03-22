@@ -1,0 +1,22 @@
+Python Programming Guide
+
+Python is a high-level, interpreted programming language created by Guido van Rossum. 
+It emphasizes code readability and simplicity, making it an excellent choice for beginners 
+and experienced developers alike.
+
+Data Structures in Python include lists, tuples, dictionaries, and sets. Lists are ordered 
+and mutable collections. Dictionaries store key-value pairs and provide fast lookup. Sets 
+are unordered collections of unique elements.
+
+Object-Oriented Programming in Python supports classes, inheritance, polymorphism, and 
+encapsulation. Classes define blueprints for objects, and inheritance allows creating 
+specialized versions of existing classes.
+
+Python Libraries for Data Science include NumPy for numerical computing, Pandas for data 
+manipulation, Matplotlib for visualization, and Scikit-learn for machine learning. These 
+libraries form the core of Python's data science ecosystem.
+
+Web Development with Python is powered by frameworks like Django, Flask, and FastAPI. 
+Django provides a full-featured framework with built-in admin panel and ORM. Flask is 
+lightweight and flexible. FastAPI is modern and designed for building APIs with automatic 
+documentation.

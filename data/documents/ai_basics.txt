@@ -1,0 +1,6 @@
+
+        Artificial Intelligence is the simulation of human intelligence by machines.
+        AI systems can learn from data, identify patterns, and make decisions.
+        Common applications include virtual assistants, recommendation systems, 
+        autonomous vehicles, and medical diagnosis tools.
+        

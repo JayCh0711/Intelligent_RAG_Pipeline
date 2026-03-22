@@ -1,0 +1,36 @@
+# Python Programming Guide
+
+Python is a high-level, interpreted programming language created by Guido van Rossum 
+in 1991. It emphasizes code readability and simplicity.
+
+## Python Features
+
+- Easy to learn syntax
+- Dynamic typing
+- Automatic memory management
+- Extensive standard library
+- Large ecosystem of third-party packages
+
+## Data Structures
+
+Python provides built-in data structures:
+- Lists: Ordered, mutable sequences [1, 2, 3]
+- Tuples: Ordered, immutable sequences (1, 2, 3)
+- Dictionaries: Key-value pairs {"name": "John", "age": 30}
+- Sets: Unordered unique elements {1, 2, 3}
+
+## Python for Data Science
+
+Popular libraries include:
+- NumPy for numerical computing
+- Pandas for data manipulation
+- Matplotlib and Seaborn for visualization
+- Scikit-learn for machine learning
+- TensorFlow and PyTorch for deep learning
+
+## Web Development
+
+Python web frameworks:
+- Django: Full-featured framework with ORM and admin
+- Flask: Lightweight and flexible microframework
+- FastAPI: Modern async framework with automatic documentation
